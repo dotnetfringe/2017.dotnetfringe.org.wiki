@@ -8,5 +8,5 @@ Edit this wiki page and add your talk to the table below. We will send you an em
 
 ## Submissions
 
-| Name | Email | Title | Short abstract
+| Name | Github ID | Title | Short abstract
 |------|-------|-------|-------------
