@@ -11,7 +11,7 @@ Edit this wiki page and add your talk to the table below. We will send you an em
 
 ## Submissions
 
-| Name | Email | Title | Short abstract
-|------|-------|-------|-------------
-|Steven Kirk|grokys@gmail.com|Introduction to Avalonia|Avalonia is a cross-platform UI toolkit, similar to WPF/UWP currently under development|
-|Glenn Block|glenn.block@gmail.com|Scriptcs, what's new|In the past year we've added a lot of coolness to scriptcs. I'll take you through the highlights in 5 mins!|
+| Name | Email | Title | Short abstract | Status |
+|------|-------|-------|----------------|--------|
+|Steven Kirk|grokys@gmail.com|Introduction to Avalonia|Avalonia is a cross-platform UI toolkit, similar to WPF/UWP currently under development|Accepted|
+|Glenn Block|glenn.block@gmail.com|Scriptcs, what's new|In the past year we've added a lot of coolness to scriptcs. I'll take you through the highlights in 5 mins!|Pending|
