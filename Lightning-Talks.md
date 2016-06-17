@@ -15,3 +15,4 @@ Edit this wiki page and add your talk to the table below. We will send you an em
 |------|-------|-------|----------------|--------|
 |Steven Kirk|grokys@gmail.com|Introduction to Avalonia|Avalonia is a cross-platform UI toolkit, similar to WPF/UWP currently under development|Accepted|
 |Glenn Block|glenn.block@gmail.com|Scriptcs, what's new|In the past year we've added a lot of coolness to scriptcs. I'll take you through the highlights in 5 mins!|Pending|
+|Andrea Goulet|andrea@corgibytes.com|Typing In Dvorak|Why type in this obscure keyboard layout? Tips for getting started|Pending|
