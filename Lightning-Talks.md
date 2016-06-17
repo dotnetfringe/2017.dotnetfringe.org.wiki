@@ -13,3 +13,4 @@ Edit this wiki page and add your talk to the table below. We will send you an em
 
 | Name | Email | Title | Short abstract
 |------|-------|-------|-------------
+|Steven Kirk|grokys@gmail.com|Introduction to Avalonia|Avalonia is a cross-platform UI toolkit, similar to WPF/UWP currently under development|
