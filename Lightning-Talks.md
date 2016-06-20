@@ -19,3 +19,4 @@ Edit this wiki page and add your talk to the table below. We will send you an em
 |Robert Reppel|robert@adaptechsolutions.ca|Vanquish Legacy Code in 5 Minutes Flat|A very concise guide to making legacy systems publish events so you don't have to touch the stuff again and can write shiny new code instead.|Pending|
 |Chris Holt|lefthandedgoat@gmail.com|Create full dynamic sites in no time|Turn a description of a site into a working crud app in no time with genit.|Pending|
 |Ryan Rousseau|ryan.rousseau@gmail.com|FAKE it til you make it|An intro to creating build scripts with FAKE - F# Make|Pending|
+|Rafe Kemmis|rafe@kemmis.info|Managing Entity Framework DbContext Instances Using Mehdime DbContextScope|Pending|
