@@ -20,3 +20,4 @@ Edit this wiki page and add your talk to the table below. We will send you an em
 |Chris Holt|lefthandedgoat@gmail.com|Create full dynamic sites in no time|Turn a description of a site into a working crud app in no time with genit.|Pending|
 |Ryan Rousseau|ryan.rousseau@gmail.com|FAKE it til you make it|An intro to creating build scripts with FAKE - F# Make|Pending|
 |Rafe Kemmis|rafe@kemmis.info|Managing Entity Framework DbContext Instances Using Mehdime DbContextScope|Quick overview of one approach to sharing DbContext instances between various parts of your app.|Pending|
+|Dave Glick & Ben Hyrman|ben.hyrman@gmail.com|Giving Back: Your First Pull Request|Contributing back to the projects you use; from fork to pull request to merge.|Pending|
