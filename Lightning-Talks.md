@@ -22,3 +22,4 @@ Edit this wiki page and add your talk to the table below. We will send you an em
 |Rafe Kemmis|rafe@kemmis.info|Managing Entity Framework DbContext Instances Using Mehdime DbContextScope|Quick overview of one approach to sharing DbContext instances between various parts of your app.|Pending|
 |Dave Glick & Ben Hyrman|ben.hyrman@gmail.com|Giving Back: Your First Pull Request|Contributing back to the projects you use; from fork to pull request to merge.|Pending|
 |Mathew Glodack|mathewg@procore.com|Making Deployment Less Painful|How and why we built our own windows installer.|Pending|
+|Julie Lerman|julielerman@gmail.com|Domain Modeling with the Neko Atsume Kitty Collector Game| Neko Atsume has over 10M downloads and over 25K reviews. We’ll use the behaviors of this wildly popular, yet ridiculously simple game, in a little domain modeling exercise.|Pending|
