@@ -23,3 +23,4 @@ Edit this wiki page and add your talk to the table below. We will send you an em
 |Dave Glick & Ben Hyrman|ben.hyrman@gmail.com|Giving Back: Your First Pull Request|Contributing back to the projects you use; from fork to pull request to merge.|Pending|
 |Mathew Glodack|mathewg@procore.com|Making Deployment Less Painful|How and why we built our own windows installer.|Pending|
 |Julie Lerman|julielerman@gmail.com|Domain Modeling with the Neko Atsume Kitty Collector Game| Neko Atsume has over 10M downloads and over 25K reviews. We’ll use the behaviors of this wildly popular, yet ridiculously simple game, in a little domain modeling exercise.|Pending|
+|Robert Zalaudek|robert@pearlfishers.it|Event Storming For .NET Projects|Event storming is a form of domain-modelling that describes the deliverables of a system in the form of events. I’ll describe how it works and how it can be used to help make any software project succeed.|Pending|
