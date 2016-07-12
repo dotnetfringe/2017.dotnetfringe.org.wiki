@@ -34,3 +34,5 @@ Edit this wiki page and add your talk to the table below. We will send you an em
 |Glenn Block|glenn.block@gmail.com|Scriptcs, what's new|In the past year we've added a lot of coolness to scriptcs. I'll take you through the highlights in 5 mins!|Accepted|
 |Daniel Plaisted|daplaist@microsoft.com|How to be more inclusive in tech|Practical tips for how we can make our community more welcoming and inclusive for all people. [Slide deck](http://tinyurl.com/unboxed-inclusivity-slides)||
 |Abhijeet Patel|patelabhijeet@yahoo.com|The love hate relationship of OPTIONS/CORS and IIS| Is your enterprise a MSFT shop? Are you writing services secured with Windows auth/Kerberos?  CORS wors? I'll go over a quick, relatively low touch solution in 5 minutes to go over what we did to tackle this. [Link](http://geekswithblogs.net/abhijeetp/archive/2016/06/04/adding-cors-support-for-asp.net--webapi-the-no-hassle.aspx)||
+
+Upload slides here: https://www.dropbox.com/home/Fringe
