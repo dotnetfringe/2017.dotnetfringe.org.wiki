@@ -13,4 +13,4 @@ Edit this wiki page and add your talk to the table below. We will send you an em
 
 | Name | Email | Title | Short abstract | Status |
 |------|-------|-------|----------------|--------|
-|Sumeya Block|glenn.block@gmail.com|Jewelbots, programmable friendship bracelets for kids|Jewelbots are programmable bracelets for teenage girls. Founded by Sara Chipps, they have an Arduinio device and are fun and easy to program. In this talk I give you a quick overview of [Jewelbots](https://jewelbots.com), why I think they are cool, and I'll show you how to code like a girl.||
+|Sumeya Block|glenn.block@gmail.com|Jewelbots, programmable friendship bracelets for kids|[Jewelbots](https://jewelbots.com) are programmable friendship bracelets aimed at girls. Founded by [Sara Chips](https://twitter.com/SaraJChipps), with Jewelbots you can share the code you program and have fun with friends. Jewelbots include a small Arduino board and are fun a easy to program. In this talk I will explain how you can code your Jewelbot do awesome things and why they are so fun! I'll show you how to #codelikeagirl||
