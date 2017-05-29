@@ -3,6 +3,8 @@
 ## Overview
 If you have a topic your passionate about, and you are attending .NET Fringe, why not submit a Lightning talk?
 
+*Note*: Precedence will be given to those who are not speaking at .NET Fringe this year and who have not given a Lightning talk previously.
+
 ## Format
 Lightning talks are 5 minutes with 1 additional minute of setup.  
 
